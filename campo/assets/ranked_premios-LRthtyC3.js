@@ -1,0 +1,1 @@
+import{g as e}from"./main-Cg3mE1hr.js";export{e as iniciarPremios};
