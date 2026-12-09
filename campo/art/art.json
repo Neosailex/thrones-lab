@@ -121,8 +121,8 @@
  },
  "gnomo_techo": {
   "file": "art/gnomo_techo.png",
-  "w": 256,
-  "h": 416
+  "w": 420,
+  "h": 446
  },
  "gnomo_muro_top": {
   "file": "art/gnomo_muro_top.png",
@@ -151,8 +151,8 @@
  },
  "orco_techo": {
   "file": "art/orco_techo.png",
-  "w": 256,
-  "h": 351
+  "w": 408,
+  "h": 282
  },
  "orco_muro_top": {
   "file": "art/orco_muro_top.png",
