@@ -1,0 +1,1 @@
+import{g as e}from"./main-Dwc-g2HS.js";export{e as iniciarPremios};
