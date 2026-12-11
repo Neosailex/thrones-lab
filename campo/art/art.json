@@ -276,32 +276,32 @@
  },
  "baranda_humano": {
   "file": "art/baranda_humano.webp",
-  "w": 512,
-  "h": 115
+  "w": 256,
+  "h": 58
  },
  "baranda_enano": {
   "file": "art/baranda_enano.webp",
-  "w": 512,
-  "h": 96
+  "w": 256,
+  "h": 48
  },
  "baranda_elfo": {
   "file": "art/baranda_elfo.webp",
-  "w": 512,
-  "h": 115
+  "w": 256,
+  "h": 58
  },
  "baranda_drow": {
   "file": "art/baranda_drow.webp",
-  "w": 512,
-  "h": 104
+  "w": 256,
+  "h": 52
  },
  "baranda_gnomo": {
   "file": "art/baranda_gnomo.webp",
-  "w": 512,
-  "h": 99
+  "w": 256,
+  "h": 50
  },
  "baranda_orco": {
   "file": "art/baranda_orco.webp",
-  "w": 512,
-  "h": 136
+  "w": 256,
+  "h": 68
  }
 }
