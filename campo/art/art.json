@@ -273,5 +273,35 @@
   "file": "art/fogata_llama.png",
   "w": 100,
   "h": 72
+ },
+ "baranda_humano": {
+  "file": "art/baranda_humano.webp",
+  "w": 512,
+  "h": 115
+ },
+ "baranda_enano": {
+  "file": "art/baranda_enano.webp",
+  "w": 512,
+  "h": 96
+ },
+ "baranda_elfo": {
+  "file": "art/baranda_elfo.webp",
+  "w": 512,
+  "h": 115
+ },
+ "baranda_drow": {
+  "file": "art/baranda_drow.webp",
+  "w": 512,
+  "h": 104
+ },
+ "baranda_gnomo": {
+  "file": "art/baranda_gnomo.webp",
+  "w": 512,
+  "h": 99
+ },
+ "baranda_orco": {
+  "file": "art/baranda_orco.webp",
+  "w": 512,
+  "h": 136
  }
 }
