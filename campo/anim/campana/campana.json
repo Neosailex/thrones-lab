@@ -1228,16 +1228,17 @@
   },
   "heraldo_estandartes": {
    "tipo": "suelo",
-   "w": 454,
+   "w": 751,
    "h": 760,
-   "cx": 249.7,
+   "cx": 376.9,
    "cy": 425.2,
    "piso": 756,
    "poses": [
     "quieto",
     "alza",
     "ataca",
-    "golpe"
+    "golpe",
+    "muere"
    ]
   },
   "heraldo_inquisidor": {
@@ -1317,16 +1318,17 @@
   },
   "heraldo_bestias": {
    "tipo": "suelo",
-   "w": 471,
+   "w": 722,
    "h": 760,
-   "cx": 261.9,
-   "cy": 361.7,
-   "piso": 757,
+   "cx": 345.9,
+   "cy": 358.6,
+   "piso": 750,
    "poses": [
     "quieto",
     "alza",
     "ataca",
-    "golpe"
+    "golpe",
+    "muere"
    ]
   },
   "heraldo_tambor": {
@@ -1436,28 +1438,32 @@
   },
   "heraldo_arana": {
    "tipo": "suelo",
-   "w": 1122,
+   "w": 1217,
    "h": 760,
-   "cx": 582.5,
+   "cx": 669.0,
    "cy": 375.3,
    "piso": 713,
    "poses": [
     "quieto",
+    "alza",
+    "ataca",
+    "golpe",
     "muere"
    ]
   },
   "heraldo_sinrostro": {
    "tipo": "suelo",
-   "w": 460,
+   "w": 760,
    "h": 760,
-   "cx": 264.7,
+   "cx": 361.2,
    "cy": 399.0,
    "piso": 756,
    "poses": [
     "quieto",
     "alza",
     "ataca",
-    "golpe"
+    "golpe",
+    "muere"
    ]
   },
   "heraldo_pozo": {
@@ -2514,7 +2520,7 @@
   "h": 420
  },
  "heraldo_estandartes/quieto": {
-  "w": 454,
+  "w": 751,
   "h": 760
  },
  "heraldo_inquisidor/quieto": {
@@ -2538,7 +2544,7 @@
   "h": 760
  },
  "heraldo_bestias/quieto": {
-  "w": 471,
+  "w": 722,
   "h": 760
  },
  "heraldo_tambor/quieto": {
@@ -2570,11 +2576,11 @@
   "h": 760
  },
  "heraldo_arana/quieto": {
-  "w": 1122,
+  "w": 1217,
   "h": 760
  },
  "heraldo_sinrostro/quieto": {
-  "w": 460,
+  "w": 760,
   "h": 760
  },
  "heraldo_pozo/quieto": {
@@ -2614,19 +2620,19 @@
   "h": 760
  },
  "heraldo_arana/muere": {
-  "w": 1122,
+  "w": 1217,
   "h": 760
  },
  "heraldo_bestias/alza": {
-  "w": 471,
+  "w": 722,
   "h": 760
  },
  "heraldo_bestias/ataca": {
-  "w": 471,
+  "w": 722,
   "h": 760
  },
  "heraldo_bestias/golpe": {
-  "w": 471,
+  "w": 722,
   "h": 760
  },
  "heraldo_cadenas/alza": {
@@ -2710,15 +2716,15 @@
   "h": 760
  },
  "heraldo_estandartes/alza": {
-  "w": 454,
+  "w": 751,
   "h": 760
  },
  "heraldo_estandartes/ataca": {
-  "w": 454,
+  "w": 751,
   "h": 760
  },
  "heraldo_estandartes/golpe": {
-  "w": 454,
+  "w": 751,
   "h": 760
  },
  "heraldo_ingeniero/alza": {
@@ -2798,15 +2804,15 @@
   "h": 760
  },
  "heraldo_sinrostro/alza": {
-  "w": 460,
+  "w": 760,
   "h": 760
  },
  "heraldo_sinrostro/ataca": {
-  "w": 460,
+  "w": 760,
   "h": 760
  },
  "heraldo_sinrostro/golpe": {
-  "w": 460,
+  "w": 760,
   "h": 760
  },
  "heraldo_tambor/alza": {
@@ -2839,6 +2845,30 @@
  },
  "heraldo_yunque/muere": {
   "w": 745,
+  "h": 760
+ },
+ "heraldo_estandartes/muere": {
+  "w": 751,
+  "h": 760
+ },
+ "heraldo_sinrostro/muere": {
+  "w": 760,
+  "h": 760
+ },
+ "heraldo_bestias/muere": {
+  "w": 722,
+  "h": 760
+ },
+ "heraldo_arana/alza": {
+  "w": 1217,
+  "h": 760
+ },
+ "heraldo_arana/ataca": {
+  "w": 1217,
+  "h": 760
+ },
+ "heraldo_arana/golpe": {
+  "w": 1217,
   "h": 760
  }
 }
