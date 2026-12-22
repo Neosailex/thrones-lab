@@ -101,9 +101,44 @@
 "h": 256
 },
 "nucleo_cerrado": {
-"w": 300,
-"h": 300,
-"provisorio": true
+"w": 353,
+"h": 360
+},
+"nucleo_abierto": {
+"w": 360,
+"h": 313
+},
+"nucleo_tapa_izq": {
+"w": 85,
+"h": 105,
+"o": [
+0,
+0
+],
+"piv": [
+80.0,
+22.0
+]
+},
+"nucleo_tapa_der": {
+"w": 84,
+"h": 104,
+"o": [
+276,
+0
+],
+"piv": [
+4.0,
+22.0
+]
+},
+"nucleo_cuerpo": {
+"w": 360,
+"h": 313,
+"hueco": [
+180.0,
+75.0
+]
 },
 "layout": {
 "chim_1": {
