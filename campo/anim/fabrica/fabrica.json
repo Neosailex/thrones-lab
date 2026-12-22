@@ -100,6 +100,11 @@
 "w": 239,
 "h": 256
 },
+"nucleo_cerrado": {
+"w": 300,
+"h": 300,
+"provisorio": true
+},
 "layout": {
 "chim_1": {
 "img": "chim_1",
@@ -235,6 +240,15 @@
 "px": 0,
 "py": 0,
 "z": 10
+},
+"nucleo": {
+"img": "nucleo_cerrado",
+"x": 0,
+"y": -6,
+"w": 72,
+"px": 0.5,
+"py": 1,
+"z": 3.5
 },
 "eng_a": {
 "img": "eng_a",
