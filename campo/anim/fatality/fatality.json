@@ -1,0 +1,20 @@
+{
+  "_": "Fatalities (docs/pvp-progreso.md parte 4). Arte de S04c (Juan 27/12). Medidas en px de cada recorte; articulaciones para armar en SPINE (rigFromJoints). Todavía no lo usa ningún código: lo conecta 010.",
+  "cartel": { "img": "cartel_victoria.webp", "w": 1000, "h": 365, "texto": [150, 95, 850, 270], "nota": "vacío: el texto lo pone el juego con t(); sirve para Victoria dracónica, real y aplastante" },
+  "dragon": {
+    "asoma": { "img": "dragon/asoma.webp", "w": 603, "h": 700, "nota": "de frente, boca cerrada; cortado recto abajo (va detrás del castillo)",
+      "J": { "base": [301, 700], "chest": [301, 520], "neck2": [301, 235], "top": [301, 30], "shL": [70, 600], "shR": [535, 600] },
+      "Z": { "cabeza": [150, 0, 460, 250], "cuello": [195, 220, 410, 520] } },
+    "ruge": { "img": "dragon/ruge.webp", "w": 603, "h": 700, "nota": "MISMO lienzo y articulaciones que asoma: se cambia de dibujo en el momento rápido. Boca (de donde sale el fuego): [301, 215]",
+      "J": { "base": [301, 700], "chest": [301, 520], "neck2": [301, 235], "top": [301, 30], "shL": [70, 600], "shR": [535, 600], "boca": [301, 215] },
+      "Z": { "cabeza": [150, 0, 460, 250], "cuello": [195, 220, 410, 520] } },
+    "alas_de_frente": "el ala del v4 (anim/dragon/v4/ala.webp) en shL y espejada en shR, DETRÁS del cuerpo",
+    "garra_izq": { "img": "dragon/garra_izq.webp", "w": 185, "h": 460, "J": { "hombro": [92, 0], "muneca": [92, 330], "dedos": [92, 450] }, "nota": "va DELANTE del castillo, apoyada en el borde de arriba" },
+    "garra_der": { "img": "dragon/garra_der.webp", "w": 186, "h": 460, "J": { "hombro": [93, 0], "muneca": [93, 330], "dedos": [93, 450] } },
+    "lleva": { "img": "dragon/lleva.webp", "w": 609, "h": 640, "nota": "de costado mirando a la derecha, subiendo; sin alas (ala del v4 en sh). Mismo formato que POSES de dragon4.js",
+      "J": { "hip": [255, 370], "chest": [370, 230], "neck2": [500, 60], "snout": [600, 8], "t1": [170, 470], "t2": [20, 632], "sh": [340, 205], "agarre": [240, 515] },
+      "Z": { "cabeza": [450, 0, 609, 95], "cuello": [370, 40, 520, 230], "cola1": [110, 380, 240, 520], "cola2": [0, 480, 160, 640], "patas": [200, 380, 300, 530] } },
+    "pata_cerrada": { "img": "dragon/pata_cerrada.webp", "w": 219, "h": 390, "J": { "arriba": [60, 0], "tobillo": [95, 290], "agarre": [165, 345] }, "nota": "va DELANTE del rey (lo tapa a la altura del pecho); la pierna sale del 'agarre' de lleva" },
+    "pata_abierta": { "img": "dragon/pata_abierta.webp", "w": 260, "h": 420, "J": { "arriba": [50, 0], "tobillo": [85, 290], "agarre": [190, 370] }, "nota": "misma escala que la cerrada: se cambia al soltarlo en el portal" }
+  }
+}
